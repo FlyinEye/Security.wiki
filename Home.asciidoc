@@ -1,0 +1,11 @@
+Welcome to the Security wiki!
+I have no idea what I am doing. SO this wiki is here to inform you of such.
+
+What I would like to do or my current goals.
+I would like to make this my cloud resource for all things security & security code related.
+
+I would like it if some helpful individuals would add security resources I don't have here yet.
+
+While doing this I hope to learn how to do several things on git that I currently am pretty clueless about.
+Like how do I copy another resource I find on git, under my own FlyinEye/https://github.com/FlyinEye/Security[Security]
+
