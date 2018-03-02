@@ -7,5 +7,7 @@ I would like to make this my cloud resource for all things security & security c
 I would like it if some helpful individuals would add security resources I don't have here yet.
 
 While doing this I hope to learn how to do several things on git that I currently am pretty clueless about.
-Like how do I copy another resource I find on git, under my own FlyinEye/https://github.com/FlyinEye/Security[Security]
+Like how do I copy another resource I find on git, under my own FlyinEye/ https://github.com/FlyinEye/Security[Security]
+Also how to organize all this. For example, I would like to copy or clone ( I don't know if clone is the correct term yet)
+
 
